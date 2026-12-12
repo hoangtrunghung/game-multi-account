@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/account-loader/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/account-loader/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/emulator-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/emulator-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/game-runtime/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/game-runtime/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/manager-app/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/manager-app/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/network-proxy/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/network-proxy/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/shared-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/shared-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

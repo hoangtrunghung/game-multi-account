@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.yourorg</groupId>
+        <artifactId>game-multi-account</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>network-proxy</artifactId>
+    <packaging>jar</packaging>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.yourorg</groupId>
+            <artifactId>shared-api</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+    </dependencies>
+
+    <!--
+        CHƯA CHỐT THIẾT KẾ — đang chờ xác nhận điểm chốt gọi mạng trong code game
+        (tương tự cách đã tìm ra RMS.java là điểm chốt duy nhất cho RecordStore).
+        Nghi ngờ có 1 class kiểu "Connect.java"/"Http.java" gọi
+        javax.microedition.io.Connector.open(...) — cần xác nhận trước khi viết.
+    -->
+
+</project>
